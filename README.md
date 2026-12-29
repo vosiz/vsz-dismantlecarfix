@@ -1,4 +1,5 @@
 # Dismantle Car Fix
+**Moved:** this mod now lives in [vosiz/vsz-pz-mods](https://github.com/vosiz/vsz-pz-mods/tree/main/DismantleCarFix). This repository is kept for version 1.0.0 only.
 A Project Zomboid (Build 42) patch for Nepenthe's "Dismantle Any Car" mod, so the dismantle action works on any vehicle again, not only on burnt or smashed wrecks.
 ## Motivation
 Torch on, mask on, and the car you wanted to dismantle just stays there; this patch makes "Dismantle Any Car" work on any vehicle and drops what's left inside on the ground.
